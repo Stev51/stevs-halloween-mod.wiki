@@ -14,7 +14,7 @@ Apple Pie is a craftable food item. It is functionally identical to vanilla Pump
     <td align="center"> 4.8 </td>
   </tr>
   <tr>
-    <td> Always consumbale </td>
+    <td> Always consumable </td>
     <td align="center"> No </td>
   </tr>
   <tr>
