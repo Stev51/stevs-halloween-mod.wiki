@@ -13,4 +13,4 @@ Spruce leaves are left unchanged, so they will remain green in all biomes.
 Currently, no exceptions have been made for warmer biomes, causing jungles, swamps, etc. to also appear red. This may be changed in future versions.
 
 ## Example Image
-<img width="1920" height="999" alt="Screenshot of forest" class="resizable-image" width=600 src="https://github.com/user-attachments/assets/3306004a-6f1f-44c2-bc11-55d1b2361a89" />
+<img width="600" alt="Screenshot of forest" class="resizable-image" src="https://github.com/user-attachments/assets/3306004a-6f1f-44c2-bc11-55d1b2361a89" />
