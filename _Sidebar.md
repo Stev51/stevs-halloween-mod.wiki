@@ -1,7 +1,7 @@
-[Home](https://github.com/Stev51/stevs-halloween-mod/wiki)
+### [Home](https://github.com/Stev51/stevs-halloween-mod/wiki)
 
-### Foods
+## Foods
 * [Apple Pie](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Pie)
 
-### Miscellaneous
+## Miscellaneous
 * [Foliage Colors](https://github.com/Stev51/stevs-halloween-mod/wiki/Foliage-Colors)
