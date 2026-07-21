@@ -1,4 +1,4 @@
-Ghost is a monster that spawns in low light in most overworld biomes.
+Ghost is a hostile mob that spawns in low light in most overworld biomes.
 
 It uses the default player model and animations.
 
