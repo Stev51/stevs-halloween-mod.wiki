@@ -15,7 +15,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Movement Speed </td>
-    <td align="center"> 0.25 </td>
+    <td align="center"> 0.23 </td>
   </tr>
   <tr>
     <td> Attack Damage </td>
@@ -33,7 +33,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Spawn Group Size </td>
-    <td align="center"> 1 - 4 </td>
+    <td align="center"> 2 - 4 </td>
   </tr>
   <tr>
     <td> Spawn Egg Colors </td>
