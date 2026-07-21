@@ -47,7 +47,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Hurt Sounds </td>
-    <td align="center"> Wolf Hurt </td>
+    <td align="center"> Wolf Growl </td>
   </tr>
   <tr>
     <td> Death Sounds </td>
