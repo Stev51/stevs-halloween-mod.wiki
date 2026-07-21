@@ -2,6 +2,8 @@ Vampire is a hostile mob that spawns in low light in most overworld biomes.
 
 It uses the default player model and animations.
 
+It burns in sunlight and avoids it.
+
 ## Appearance
 Photo to be added.
 
@@ -21,7 +23,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Tags </td>
-    <td align="center"> Undead (#minecraft:undead) </td>
+    <td align="center"> #minecraft:undead </td>
   </tr>
 </table>
 <table>
