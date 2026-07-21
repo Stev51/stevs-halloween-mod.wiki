@@ -15,7 +15,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Movement Speed </td>
-    <td align="center"> 0.25 </td>
+    <td align="center"> 0.3 </td>
   </tr>
   <tr>
     <td> Attack Damage </td>
@@ -29,11 +29,11 @@ Photo to be added.
 <table>
   <tr>
     <td> Spawn Weight </td>
-    <td align="center"> Overworld: 80 <br> Basalt Deltas: 40 <br> Crimson Forest: 5 <br> Nether Wastes: 50 <br> Soul Sand Valley: 5 <br> Warped Forest: 1 </td>
+    <td align="center"> Overworld: 50 <br> Basalt Deltas: 40 <br> Crimson Forest: 5 <br> Nether Wastes: 50 <br> Soul Sand Valley: 5 <br> Warped Forest: 1 </td>
   </tr>
   <tr>
     <td> Spawn Group Size </td>
-    <td align="center"> 1 - 4 </td>
+    <td align="center"> 3 - 5 </td>
   </tr>
   <tr>
     <td> Spawn Egg Colors </td>
