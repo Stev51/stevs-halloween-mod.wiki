@@ -1,4 +1,4 @@
-Vampire is a monster that spawns in low light in most overworld biomes.
+Vampire is a hostile mob that spawns in low light in most overworld biomes.
 
 It uses the default player model and animations.
 
