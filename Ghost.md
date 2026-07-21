@@ -2,7 +2,7 @@ Ghost is a hostile mob that spawns in low light in most overworld biomes.
 
 It uses the default player model and animations.
 
-It neither burns in sunlight nor avoids sunlight.
+It neither burns in sunlight nor avoids it.
 
 ## Appearance
 Photo to be added.
