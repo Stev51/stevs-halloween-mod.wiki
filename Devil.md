@@ -29,7 +29,7 @@ Photo to be added.
 <table>
   <tr>
     <td> Spawn Weight </td>
-    <td align="center"> 80 </td>
+    <td align="center"> Overworld: 80 <br> Basalt Deltas: 40 <br> Crimson Forest: 5 <br> Nether Wastes: 50 <br> Soul Sand Valley: 5 <br> Warped Forest: 1 </td>
   </tr>
   <tr>
     <td> Spawn Group Size </td>
