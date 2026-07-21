@@ -21,7 +21,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Tags </td>
-    <td align="center"> Immune to Fall Damage (#minecraft:fall_damage_immune), Undead (#minecraft:undead) </td>
+    <td align="center"> Immune to Fall Damage (#minecraft:fall_damage_immune) <br> Undead (#minecraft:undead) </td>
   </tr>
 </table>
 <table>
