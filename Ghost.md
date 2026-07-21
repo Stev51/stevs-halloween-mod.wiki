@@ -2,6 +2,8 @@ Ghost is a hostile mob that spawns in low light in most overworld biomes.
 
 It uses the default player model and animations.
 
+It neither burns in sunlight nor avoids sunlight.
+
 ## Appearance
 Photo to be added.
 
@@ -21,7 +23,7 @@ Photo to be added.
   </tr>
   <tr>
     <td> Tags </td>
-    <td align="center"> Immune to Fall Damage (#minecraft:fall_damage_immune) <br> Undead (#minecraft:undead) </td>
+    <td align="center"> #minecraft:fall_damage_immune <br> #minecraft:powder_snow_walkable_mobs <br> #minecraft:undead </td>
   </tr>
 </table>
 <table>
