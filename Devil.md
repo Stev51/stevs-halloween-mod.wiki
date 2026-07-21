@@ -1,4 +1,4 @@
-Devil is a hostile mob that spawns in low light in most overworld biomes. It also spawns at all times in all Nether biomes.
+Devil is a hostile mob that spawns in low light in most overworld biomes. It also spawns in all Nether biomes.
 
 It neither burns in sunlight nor avoids it. It is also immune to fire damage (but may still be set aflame).
 
