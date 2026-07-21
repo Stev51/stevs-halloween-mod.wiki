@@ -11,15 +11,15 @@ Photo to be added.
 <table>
   <tr>
     <td> Health </td>
-    <td align="center"> 20 </td>
+    <td align="center"> 40 </td>
   </tr>
   <tr>
     <td> Movement Speed </td>
-    <td align="center"> 0.25 </td>
+    <td align="center"> 0.35 </td>
   </tr>
   <tr>
     <td> Attack Damage </td>
-    <td align="center"> 3 </td>
+    <td align="center"> 6 </td>
   </tr>
   <tr>
     <td> Tags </td>
@@ -29,7 +29,7 @@ Photo to be added.
 <table>
   <tr>
     <td> Spawn Weight </td>
-    <td align="center"> 80 </td>
+    <td align="center"> 50 </td>
   </tr>
   <tr>
     <td> Spawn Group Size </td>
