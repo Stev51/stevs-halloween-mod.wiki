@@ -10,5 +10,8 @@ Use the links below or the sidebar to navigate:
 * [Vampire](https://github.com/Stev51/stevs-halloween-mod/wiki/Vampire)
 * [Werewolf](https://github.com/Stev51/stevs-halloween-mod/wiki/Werewolf)
 
+## Crops
+* [Apple Tree](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Tree)
+
 ## Miscellaneous
 * [Foliage Colors](https://github.com/Stev51/stevs-halloween-mod/wiki/Foliage-Colors)
