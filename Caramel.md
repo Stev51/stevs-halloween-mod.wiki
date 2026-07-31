@@ -2,6 +2,8 @@ Caramel is a craftable [Candy](https://github.com/Stev51/stevs-halloween-mod/wik
 
 Like all Candy items, it can be dropped from certain mobs.
 
+It can be used to craft [Caramel Apples](https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel-Apple).
+
 ## Stats
 
 <table>
