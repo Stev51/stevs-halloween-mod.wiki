@@ -56,19 +56,19 @@ Like all Candy items, it can be dropped from certain mobs.
     <th colspan="3">Crafting Table</th>
   </tr>
   <tr>
-    <td align="center">  </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
+  </tr>
+  <tr>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
     <td align="center"> Milk Bucket </td>
-    <td align="center">  </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
   </tr>
   <tr>
-    <td align="center"> Wheat </td>
-    <td align="center"> Sugar </td>
-    <td align="center"> Wheat </td>
-  </tr>
-  <tr>
-    <td align="center">  </td>
-    <td align="center">  </td>
-    <td align="center">  </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie">Sugar Cookie</a> </td>
   </tr>
 </table>
 
