@@ -28,6 +28,9 @@ Like all Candy items, it can be dropped from certain mobs.
 1. Shaped (1x Caramel Apple)
 <table>
   <tr>
+    <th colspan="3">Crafting Table</th>
+  </tr>
+  <tr>
     <td align="center">  </td>
     <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel">Caramel</a> </td>
     <td align="center">  </td>
