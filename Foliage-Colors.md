@@ -6,7 +6,7 @@ The foliage color has been changed to use red hues, and the grass color has been
 
 Birch leaves have been overriden to use the following sprite with no dynamic coloring:
 
-<img width="256" height="256" alt="Birch Leaves sprite" src="https://github.com/user-attachments/assets/b534a2fa-a551-4e2f-8c77-d6f7fc7e87b6" />
+<img width="64" height="64" alt="Birch Leaves sprite" src="https://github.com/user-attachments/assets/b534a2fa-a551-4e2f-8c77-d6f7fc7e87b6" />
 
 Spruce leaves are left unchanged, so they will remain green in all biomes.
 
