@@ -4,7 +4,8 @@ Apple Core is an item crafted from Apples. Its only purpose is to place Apple Sa
 
 ## Recipes
 
-Placeholder
+1. Shapeless (1x Apple Core)
+    - 1x Apple
 
 ## Sprite
 
