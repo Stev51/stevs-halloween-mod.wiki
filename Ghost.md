@@ -4,9 +4,6 @@ It neither burns in sunlight nor avoids it.
 
 It uses the default player model and animations.
 
-## Appearance
-Photo to be added.
-
 ## Stats
 <table>
   <tr>
@@ -56,4 +53,7 @@ Photo to be added.
 </table>
 
 ## Drops
-None.
+Like all monsters in the mod, Ghost has a 25% chance to drop one (Candy)[https://github.com/Stev51/stevs-halloween-mod/wiki/Candy] item on death.
+
+## Appearance
+Photo to be added.
