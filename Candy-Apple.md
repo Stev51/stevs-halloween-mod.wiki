@@ -1,5 +1,7 @@
 Candy Apple is a craftable [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) food item.
 
+Like all Candy items, it can be dropped from certain mobs.
+
 ## Stats
 
 <table>
