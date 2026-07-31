@@ -2,7 +2,7 @@ Candy is a group of food items that can drop naturally from monsters. Some candy
 
 Every monster added by Stev's Halloween Mod drops candy. When a SHM monster dies, there is a 25% chance that it will drop one candy item.
 
-Additionally, some vanilla mobs that have been designated as "spooky," such as zombies, skeletons, witches, etc., also drop candy on death in addition to their vanilla drops. The loot table for this specifies a 50% chance of dropping a random candy item. However, NeoForge injects this chance compounded with the vanilla loot tables, so the actual chance of candy dropping from a vanilla mob is much lower (I estimate closer to a 25% chance).
+Also, some vanilla mobs that have been designated as "spooky," such as zombies, skeletons, witches, etc., also drop candy on death in addition to their vanilla drops. The loot table for this specifies a 50% chance of dropping a random candy item. However, NeoForge injects this chance compounded with the vanilla loot tables, so the actual chance of candy dropping from a vanilla mob is much lower (I estimate closer to a 25% chance).
 
 ## Candy items
 * [Candy Apple](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy-Apple)
