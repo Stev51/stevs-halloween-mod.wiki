@@ -20,7 +20,7 @@ Use the links below or the sidebar to navigate:
   * [Hard Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Hard-Candy)
   * [Lollipop](https://github.com/Stev51/stevs-halloween-mod/wiki/Lollipop)
   * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
-* Misc.
+* Miscellaneous
   * [Toasted Pumpkin Seeds](https://github.com/Stev51/stevs-halloween-mod/wiki/Toasted-Pumpkin-Seeds)
 
 ## Crops
