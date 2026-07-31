@@ -43,7 +43,7 @@ It can be obtained by placing down an Apple Core, or from Apple Leaves (either b
 
 Apple Leaves is a block very similar to Oak Leaves, but with expanded functionality.
 
-Apple Leaves blocks initially appear as a yellow variant of Oak Leaves, but eventually grow visible apples. When apples are present, the block may be right-clicked to harvest the apples (1-3 apples each harvest).
+Apple Leaves blocks initially appear as a yellow variant of Oak Leaves, but eventually grow visible apples. When apples are present, the block may be right-clicked to harvest the apples (1-3 Apples each harvest).
 
 The block may be right-clicked with Bone Meal at any time to use up the Bone Meal and grow apples.
 
