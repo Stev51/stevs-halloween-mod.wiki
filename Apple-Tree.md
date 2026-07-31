@@ -2,6 +2,8 @@
 
 Apple Tree is a new type of tree which can be considered a variant of Oak Trees. It uses Oak Logs as its wood and Apple Leaves as its leaves. It's grown with Apple Saplings.
 
+Apple Trees serve to give the player a more reliable source of Apples, which are used to craft [Caramel Apples](https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel-Apple) and [Candy Apples](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy-Apple).
+
 Apple Trees do not generate in the world naturally. They can be obtained by planting an Apple Core. Once one tree is grown, more can be grown from Apple Saplings, which drop from its leaves.
 
 It grows in the exact same shape as non-fancy Oak Trees, but it cannot grow with only one block of space between the bottom leaves and the ground. Therefore, a player always has enough room to walk underneath any Apple Tree.
