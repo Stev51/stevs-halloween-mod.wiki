@@ -26,19 +26,19 @@ Candy Apple is a craftable [Candy](https://github.com/Stev51/stevs-halloween-mod
 1. Shaped (1x Candy Apple)
 <table>
   <tr>
-    <td>  </td>
-    <td> Sugar </td>
-    <td>  </td>
+    <td align="center">  </td>
+    <td align="center"> Sugar </td>
+    <td align="center">  </td>
   </tr>
   <tr>
-    <td>  </td>
-    <td> Apple </td>
-    <td>  </td>
+    <td align="center">  </td>
+    <td align="center"> Apple </td>
+    <td align="center">  </td>
   </tr>
   <tr>
-    <td>  </td>
-    <td> Stick </td>
-    <td>  </td>
+    <td align="center">  </td>
+    <td align="center"> Stick </td>
+    <td align="center">  </td>
   </tr>
 </table>
 (Any column works)
