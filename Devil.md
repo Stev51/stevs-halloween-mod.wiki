@@ -4,9 +4,6 @@ It neither burns in sunlight nor avoids it. It is also immune to fire damage (bu
 
 It uses the default player model and animations.
 
-## Appearance
-Photo to be added.
-
 ## Stats
 <table>
   <tr>
@@ -57,3 +54,6 @@ Photo to be added.
 
 ## Drops
 None.
+
+## Appearance
+Photo to be added.
