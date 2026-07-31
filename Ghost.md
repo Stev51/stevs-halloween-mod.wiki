@@ -53,7 +53,7 @@ It uses the default player model and animations.
 </table>
 
 ## Drops
-Like all monsters in the mod, Ghost has a 25% chance to drop one (Candy)[https://github.com/Stev51/stevs-halloween-mod/wiki/Candy] item on death.
+Like all monsters in the mod, Ghost has a 25% chance to drop one [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) item on death.
 
 ## Appearance
 Photo to be added.
