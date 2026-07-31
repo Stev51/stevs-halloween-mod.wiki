@@ -10,8 +10,6 @@ Placeholder
 
 <img width="256" height="256" alt="Apple Core sprite" src="https://github.com/user-attachments/assets/78e36db4-9cb9-4bf4-9a17-e9107300cf35" />
 
-Placeholder
-
 # Next section
 
 Placeholder
