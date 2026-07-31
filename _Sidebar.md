@@ -27,6 +27,10 @@
 * [Apple Tree](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Tree)
 
 ## Miscellaneous
-* [Foliage Colors](https://github.com/Stev51/stevs-halloween-mod/wiki/Foliage-Colors)
 * [Pumpkin Seeds](https://github.com/Stev51/stevs-halloween-mod/wiki/Pumpkin-Seeds)
+* [Foliage Colors](https://github.com/Stev51/stevs-halloween-mod/wiki/Foliage-Colors)
 * [Title Screen](https://github.com/Stev51/stevs-halloween-mod/wiki/Title-Screen)
+
+## Meta
+* [Interactions with Other Mods](https://github.com/Stev51/stevs-halloween-mod/wiki/Interactions-with-Other-Mods)
+* [Credits](https://github.com/Stev51/stevs-halloween-mod/wiki/Credits)
