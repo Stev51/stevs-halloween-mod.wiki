@@ -10,6 +10,10 @@ Use the links below or the sidebar to navigate:
 * [Vampire](https://github.com/Stev51/stevs-halloween-mod/wiki/Vampire)
 * [Werewolf](https://github.com/Stev51/stevs-halloween-mod/wiki/Werewolf)
 
+## Food
+* [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy)
+    * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
+
 ## Crops
 * [Apple Tree](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Tree)
 
