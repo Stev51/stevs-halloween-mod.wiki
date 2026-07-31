@@ -25,9 +25,17 @@ Apple Core is an item crafted from Apples. Its only purpose is to place Apple Sa
 
 <img width="256" height="256" alt="Apple Core sprite" src="https://github.com/user-attachments/assets/78e36db4-9cb9-4bf4-9a17-e9107300cf35" />
 
-# Apple Saplings
+# Apple Sapling
+
+It's identical to vanilla saplings, but grows Apple Trees.
 
 Like vanilla saplings, it can be placed in Flower Pots.
+
+It can be obtained by placing down an Apple Core, or from Apple Leaves (either breaking without shears or decaying).
+
+## Sprite
+
+<img width="256" height="256" alt="Apple Sapling sprite" src="https://github.com/user-attachments/assets/c5b28199-1288-4710-a9df-54a3582ecb65" />
 
 # Apple Leaves
 
