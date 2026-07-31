@@ -45,4 +45,4 @@ Candy Apple is a craftable [Candy](https://github.com/Stev51/stevs-halloween-mod
 
 ## Sprite
 
-<img width="256" height="256" alt="Peanut Butter Cup sprite" src="https://github.com/user-attachments/assets/b18e3be2-d961-4588-aad7-988e15a105be" />
+<img width="256" height="256" alt="Candy Apple sprite" src="https://github.com/user-attachments/assets/9c10df51-43db-480d-a167-266d11ed791c" />
