@@ -1,4 +1,4 @@
-Welcome to the wiki for Stev's Halloween Mod! This mod adds a bit of spooky spirit to Minecraft with autumn colors, spooky mobs, festive food items, and more!
+Welcome to the wiki for Stev's Halloween Mod! This mod adds a bit of Halloween spirit to Minecraft with autumn colors, spooky mobs, festive food items, and more!
 
 Use the links below or the sidebar to navigate:
 
