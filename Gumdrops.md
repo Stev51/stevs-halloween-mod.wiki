@@ -25,4 +25,4 @@ Like all Candy items, it can be dropped from certain mobs.
 
 ## Sprite
 
-<img width="16" height="16" alt="Gumdrops sprite" src="https://github.com/user-attachments/assets/f32450f1-4654-4dc1-b45f-4589dee8f94c" />
+<img width="256" height="256" alt="Gumdrops sprite" src="https://github.com/user-attachments/assets/de55a2a6-8af0-4c40-8758-b677d8b0149c" />
