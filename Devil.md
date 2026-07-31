@@ -1,5 +1,7 @@
 Devil is a hostile mob that spawns in low light in most overworld biomes. It also spawns in all Nether biomes.
 
+Devils always spawn with a Trident in hand. However, they never drop a Trident on death.
+
 It neither burns in sunlight nor avoids it. It is also immune to fire damage (but may still be set aflame).
 
 It uses the default player model and animations.
@@ -53,7 +55,7 @@ It uses the default player model and animations.
 </table>
 
 ## Drops
-None.
+Like all monsters in the mod, Devil has a 25% chance to drop one (Candy)[https://github.com/Stev51/stevs-halloween-mod/wiki/Candy] item on death.
 
 ## Appearance
 Photo to be added.
