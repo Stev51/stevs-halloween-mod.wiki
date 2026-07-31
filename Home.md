@@ -16,6 +16,7 @@ Use the links below or the sidebar to navigate:
   * [Caramel Apple](https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel-Apple)
   * [Caramel](https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel)
   * [Chocolate Bar](https://github.com/Stev51/stevs-halloween-mod/wiki/Chocolate-Bar)
+  * [Gumdrops](https://github.com/Stev51/stevs-halloween-mod/wiki/Gumdrops)
   * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
 * Misc.
   * [Toasted Pumpkin Seeds](https://github.com/Stev51/stevs-halloween-mod/wiki/Toasted-Pumpkin-Seeds)
