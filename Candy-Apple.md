@@ -28,6 +28,9 @@ Like all Candy items, it can be dropped from certain mobs.
 1. Shaped (1x Candy Apple)
 <table>
   <tr>
+    <th>Crafting Table</th>
+  </tr>
+  <tr>
     <td align="center">  </td>
     <td align="center"> Sugar </td>
     <td align="center">  </td>
