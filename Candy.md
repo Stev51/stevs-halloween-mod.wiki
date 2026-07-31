@@ -12,14 +12,6 @@ Placeholder
 * [Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie)
 * [Frosted Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Frosted-Sugar-Cookie)
 
-## Modded monsters that drop candy
-* [Devil](https://github.com/Stev51/stevs-halloween-mod/wiki/Devil)
-* [Ghost](https://github.com/Stev51/stevs-halloween-mod/wiki/Ghost)
-* [Monster](https://github.com/Stev51/stevs-halloween-mod/wiki/Monster)
-* [Mummy](https://github.com/Stev51/stevs-halloween-mod/wiki/Mummy)
-* [Vampire](https://github.com/Stev51/stevs-halloween-mod/wiki/Vampire)
-* [Werewolf](https://github.com/Stev51/stevs-halloween-mod/wiki/Werewolf)
-
 ## Vanilla monsters that drop candy
 * Zombie
 * Zombie Villager
@@ -33,3 +25,11 @@ Placeholder
 * Cave Spider
 * Witch
 * Ghast
+
+## Modded monsters that drop candy
+* [Devil](https://github.com/Stev51/stevs-halloween-mod/wiki/Devil)
+* [Ghost](https://github.com/Stev51/stevs-halloween-mod/wiki/Ghost)
+* [Monster](https://github.com/Stev51/stevs-halloween-mod/wiki/Monster)
+* [Mummy](https://github.com/Stev51/stevs-halloween-mod/wiki/Mummy)
+* [Vampire](https://github.com/Stev51/stevs-halloween-mod/wiki/Vampire)
+* [Werewolf](https://github.com/Stev51/stevs-halloween-mod/wiki/Werewolf)
