@@ -20,6 +20,7 @@ It grows in the exact same shape as non-fancy Oak Trees, but it cannot grow with
 ## Appearance
 
 | No Apples | With Apples |
+|-----------|-------------|
 | <img width="600" alt="Screenshot of Apple Tree without apples" src="https://github.com/user-attachments/assets/010c43ac-b368-4ee0-8090-627a1e19a291" /> | <img width="600" alt="Screenshot of Apple Tree with apples" src="https://github.com/user-attachments/assets/fe653112-c3a5-45df-819a-0f86f2012265" /> |
 
 # Apple Saplings
