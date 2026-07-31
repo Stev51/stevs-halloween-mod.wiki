@@ -48,6 +48,8 @@ Like all Candy items, it can be dropped from certain mobs.
 </table>
 (Can be crafted one row lower)
 
+<br>
+
 2. Shaped (8x Frosted Sugar Cookie)
 <table>
   <tr>
