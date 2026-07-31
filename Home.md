@@ -13,6 +13,8 @@ Use the links below or the sidebar to navigate:
 ## Food
 * [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy)
     * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
+* Misc.
+    * [Toasted Pumpkin Seeds]
 
 ## Crops
 * [Apple Tree](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Tree)
