@@ -20,6 +20,8 @@ Use the links below or the sidebar to navigate:
   * [Hard Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Hard-Candy)
   * [Lollipop](https://github.com/Stev51/stevs-halloween-mod/wiki/Lollipop)
   * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
+  * [Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie)
+  * [Frosted Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Frosted-Sugar-Cookie)
 * Miscellaneous
   * [Toasted Pumpkin Seeds](https://github.com/Stev51/stevs-halloween-mod/wiki/Toasted-Pumpkin-Seeds)
 
