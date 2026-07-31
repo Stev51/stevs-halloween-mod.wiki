@@ -26,3 +26,11 @@ It grows in the exact same shape as non-fancy Oak Trees, but it cannot grow with
 # Apple Saplings
 
 Like vanilla saplings, it can be placed in Flower Pots.
+
+# Apple Leaves
+
+## Sprites
+
+| No Apples | With Apples |
+|-----------|-------------|
+| <img width="256" height="256" alt="Apple Leaves sprite without apples" src="https://github.com/user-attachments/assets/f6599bc3-d866-4cdf-b9e9-c48a6e0b1097" /> | <img width="256" height="256" alt="Apple Leaves sprite with apples" src="https://github.com/user-attachments/assets/02382711-3485-470c-9d54-ff17e3ae2e7a" /> |
