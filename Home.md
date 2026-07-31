@@ -30,3 +30,4 @@ Use the links below or the sidebar to navigate:
 
 ## Miscellaneous
 * [Foliage Colors](https://github.com/Stev51/stevs-halloween-mod/wiki/Foliage-Colors)
+* [Title Screen](https://github.com/Stev51/stevs-halloween-mod/wiki/Title-Screen)
