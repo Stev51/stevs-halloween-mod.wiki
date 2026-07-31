@@ -10,8 +10,8 @@ Splash texts have been entirely replaced with Halloween-themed splashes, which a
 
 ## Example Images
 
-<img width="600" height="1001" alt="Screenshot of title screen" src="https://github.com/user-attachments/assets/03ccc845-5017-406f-b9ca-9c47b776db62" />
-<img width="600" height="1001" alt="Screenshot of title screen" src="https://github.com/user-attachments/assets/f62de560-5cbb-44be-a25d-00ac4a2506b7" />
+<img width="600" alt="Screenshot of title screen" src="https://github.com/user-attachments/assets/03ccc845-5017-406f-b9ca-9c47b776db62" />
+<img width="600" alt="Screenshot of title screen" src="https://github.com/user-attachments/assets/f62de560-5cbb-44be-a25d-00ac4a2506b7" />
 
 ## List of splash texts
 
