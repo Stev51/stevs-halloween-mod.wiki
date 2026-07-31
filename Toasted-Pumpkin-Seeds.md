@@ -23,7 +23,7 @@ Toasted Pumpkin Seeds is a craftable food item.
 
 ## Recipes
 
-1. Smelt Pumpkin Seeds (Furnace or Smoker)
+1. Smelt Pumpkin Seeds (Furnace, Smoker, or Campfire)
 
 ## Sprite
 
