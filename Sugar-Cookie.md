@@ -4,6 +4,8 @@ Like all Candy items, it can be dropped from certain mobs.
 
 It can be considered a variant of the vanilla Cookie, as it is identical stats-wise, and crafted in a very similar manner.
 
+It can be used to craft [Frosted Sugar Cookies](https://github.com/Stev51/stevs-halloween-mod/wiki/Frosted-Sugar-Cookie).
+
 ## Stats
 
 <table>
