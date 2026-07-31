@@ -14,7 +14,7 @@ Use the links below or the sidebar to navigate:
 * [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy)
     * [Peanut Butter Cup](https://github.com/Stev51/stevs-halloween-mod/wiki/Peanut-Butter-Cup)
 * Misc.
-    * [Toasted Pumpkin Seeds]
+  * [Toasted Pumpkin Seeds]
 
 ## Crops
 * [Apple Tree](https://github.com/Stev51/stevs-halloween-mod/wiki/Apple-Tree)
