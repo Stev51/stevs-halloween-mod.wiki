@@ -53,7 +53,7 @@ It uses the default player model and animations.
 </table>
 
 ## Drops
-Like all monsters in the mod, Devil has a 25% chance to drop one [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) item on death.
+Like all monsters in the mod, Mummy has a 25% chance to drop one [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) item on death.
 
 ## Appearance
 <img width="600" alt="Screenshot of Mummy" src="https://github.com/user-attachments/assets/a7e294ec-2df9-40d7-9bf0-b9cfd035ebe7" />
