@@ -4,9 +4,6 @@ Uniquely, it tries to avoid sunlight, but does not burn in it.
 
 It uses the default player model and animations.
 
-## Appearance
-Photo to be added.
-
 ## Stats
 <table>
   <tr>
@@ -56,4 +53,7 @@ Photo to be added.
 </table>
 
 ## Drops
-None.
+Like all monsters in the mod, Monster has a 25% chance to drop one [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) item on death.
+
+## Appearance
+Photo to be added.
