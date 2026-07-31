@@ -41,11 +41,11 @@ It can be obtained by placing down an Apple Core, or from Apple Leaves (either b
 
 Apple Leaves is a block very similar to Oak Leaves, but with expanded functionality.
 
-Like vanilla leaf blocks, it must be sheared to obtain. When broken without shears or decayed, its drops are identical to Oak Leaves, except that it drops Apple Saplings instead of Oak Saplings. Also like vanilla leaves, the block is very flammable, and decays naturally based on the presence of Oak Logs.
-
 Apple Leaves blocks initially appear as a yellow variant of Oak Leaves, but eventually grow visible apples. When apples are present, the block may be right-clicked to harvest the apples (1-3 apples each harvest).
 
-Apple Leaves may be right-clicked with Bone Meal at any time to use up the Bone Meal and grow apples.
+The block may be right-clicked with Bone Meal at any time to use up the Bone Meal and grow apples.
+
+Like vanilla leaf blocks, it must be sheared to obtain. When broken without shears or decayed, its drops are identical to Oak Leaves, except that it drops Apple Saplings instead of Oak Saplings. Also like vanilla leaves, the block is very flammable, and decays naturally based on the presence of Oak Logs.
 
 **Technical details:** Apple Leaves blocks are given an Age property of 0 when placed. When they are randomly ticked, their Age increases by 1, until they reach the Age value of 3; apples are present at Age 3. Bone Meal sets Age to 3, and harvesting sets Age back to 0.
 
