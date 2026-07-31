@@ -29,7 +29,7 @@ Like all Candy items, it can be dropped from certain mobs.
 <table>
   <tr>
     <td align="center">  </td>
-    <td align="center"> [Caramel]() </td>
+    <td align="center"> [Caramel](https://github.com/Stev51/stevs-halloween-mod/wiki/Caramel) </td>
     <td align="center">  </td>
   </tr>
   <tr>
