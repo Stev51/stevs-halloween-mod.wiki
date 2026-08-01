@@ -56,4 +56,4 @@ It uses the default player model and animations.
 Like all monsters in the mod, Monster has a 25% chance to drop one [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) item on death.
 
 ## Appearance
-Photo to be added.
+<img width="600" alt="Screenshot of Monster" src="https://github.com/user-attachments/assets/566646a3-b437-4fc8-b87d-68e3d1cf0932" />
