@@ -8,7 +8,7 @@ It uses the default player model and animations.
 <table>
   <tr>
     <td> Health </td>
-    <td align="center"> 26 </td>
+    <td align="center"> 20 </td>
   </tr>
   <tr>
     <td> Movement Speed </td>
@@ -16,7 +16,7 @@ It uses the default player model and animations.
   </tr>
   <tr>
     <td> Attack Damage </td>
-    <td align="center"> 4 </td>
+    <td align="center"> 3 </td>
   </tr>
   <tr>
     <td> Tags </td>
