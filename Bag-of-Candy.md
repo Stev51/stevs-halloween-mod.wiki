@@ -49,4 +49,4 @@ It's made by consolidating any nine [Candy](https://github.com/Stev51/stevs-hall
 
 ## Sprite
 
-
+<img width="256" height="256" alt="Bag of Candy sprite" src="https://github.com/user-attachments/assets/ef247908-c530-485a-845d-5559749a3865" />
