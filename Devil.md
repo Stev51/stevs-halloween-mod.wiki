@@ -1,4 +1,4 @@
-Devil is a hostile mob that spawns in low light in all Nether biomes.
+Devil is a hostile mob that spawns in all Nether biomes.
 
 Devils always spawn with a Trident in hand. They may rarely drop a Trident on death.
 
