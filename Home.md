@@ -23,6 +23,7 @@ Use the links below or the sidebar to navigate:
   * [Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Sugar-Cookie)
   * [Frosted Sugar Cookie](https://github.com/Stev51/stevs-halloween-mod/wiki/Frosted-Sugar-Cookie)
 * Miscellaneous
+  * [Bag of Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Bag-of-Candy)
   * [Toasted Pumpkin Seeds](https://github.com/Stev51/stevs-halloween-mod/wiki/Toasted-Pumpkin-Seeds)
 
 ## Crops
