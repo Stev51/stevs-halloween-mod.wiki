@@ -36,7 +36,7 @@ It uses the default player model and animations.
   </tr>
   <tr>
     <td> Spawn Egg Colors </td>
-    <td align="center"> TBA </td>
+    <td align="center"> 0xFFAF2A18 <br> 0XFF473333 </td>
   </tr>
 </table>
 <table>
