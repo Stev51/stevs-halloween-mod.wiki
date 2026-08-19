@@ -18,7 +18,7 @@ It uses the default player model and animations.
   </tr>
   <tr>
     <td> Attack Damage </td>
-    <td align="center"> 3 </td>
+    <td align="center"> 2 </td>
   </tr>
   <tr>
     <td> Tags </td>
