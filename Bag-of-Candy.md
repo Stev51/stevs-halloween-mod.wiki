@@ -31,19 +31,19 @@ It's made by consolidating [Candy](https://github.com/Stev51/stevs-halloween-mod
     <th colspan="3">Crafting Table</th>
   </tr>
   <tr>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
   </tr>
   <tr>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
   </tr>
   <tr>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
-    <td align="center"> [#candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
   </tr>
 </table>
 
