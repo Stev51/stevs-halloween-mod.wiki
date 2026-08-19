@@ -1,6 +1,6 @@
-Devil is a hostile mob that spawns in low light in most overworld biomes. It also spawns in all Nether biomes.
+Devil is a hostile mob that spawns in low light in all Nether biomes.
 
-Devils always spawn with a Trident in hand. However, they never drop a Trident on death.
+Devils always spawn with a Trident in hand. They may rarely drop a Trident on death.
 
 It neither burns in sunlight nor avoids it. It is also immune to fire damage (but may still be set aflame).
 
@@ -28,7 +28,7 @@ It uses the default player model and animations.
 <table>
   <tr>
     <td> Spawn Weight </td>
-    <td align="center"> Overworld: 50 <br> Basalt Deltas: 40 <br> Crimson Forest: 5 <br> Nether Wastes: 50 <br> Soul Sand Valley: 5 <br> Warped Forest: 1 </td>
+    <td align="center"> Basalt Deltas: 40 <br> Crimson Forest: 5 <br> Nether Wastes: 50 <br> Soul Sand Valley: 5 <br> Warped Forest: 1 </td>
   </tr>
   <tr>
     <td> Spawn Group Size </td>
