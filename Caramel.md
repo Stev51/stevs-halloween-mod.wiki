@@ -21,7 +21,7 @@ It can be used to craft [Caramel Apples](https://github.com/Stev51/stevs-hallowe
   </tr>
   <tr>
     <td> Item Tags </td>
-    <td align="center"> None </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
   </tr>
 </table>
 
