@@ -19,7 +19,7 @@ Like all Candy items, it can be dropped from certain mobs, and it can be used to
   </tr>
   <tr>
     <td> Item Tags </td>
-    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#candy</a> </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#stevs_halloween_mod:candy</a> </td>
   </tr>
 </table>
 
