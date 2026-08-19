@@ -70,3 +70,5 @@ Splash texts have been entirely replaced with Halloween-themed splashes, which a
 * Somebody's watching me!
 * A special bag of candy!
 * The Monster Batter!
+* Come, wayward souls!
+* Patient is the night!
