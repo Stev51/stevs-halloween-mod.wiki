@@ -1,4 +1,4 @@
-### [Home](https://github.com/Stev51/stevs-halloween-mod/wiki)
+## [Home](https://github.com/Stev51/stevs-halloween-mod/wiki)
 
 ## Mobs
 * [Devil](https://github.com/Stev51/stevs-halloween-mod/wiki/Devil)
