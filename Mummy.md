@@ -1,4 +1,4 @@
-Mummy is a hostile mob that spawns in low light in most overworld biomes.
+Mummy is a hostile mob that spawns in low light in the overworld. Mummies only spawn in the Desert, Badlands, Eroded Badlands, and Wooded Badlands biome.
 
 It burns in sunlight and avoids it.
 
@@ -26,11 +26,11 @@ It uses the default player model and animations.
 <table>
   <tr>
     <td> Spawn Weight </td>
-    <td align="center"> 80 </td>
+    <td align="center"> 90 </td>
   </tr>
   <tr>
     <td> Spawn Group Size </td>
-    <td align="center"> 2 - 4 </td>
+    <td align="center"> 4 </td>
   </tr>
   <tr>
     <td> Spawn Egg Colors </td>
