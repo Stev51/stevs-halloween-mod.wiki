@@ -33,5 +33,5 @@
 
 ## Meta
 * [Interactions with Other Mods](https://github.com/Stev51/stevs-halloween-mod/wiki/Interactions-with-Other-Mods)
-* [Changelogs History](https://github.com/Stev51/stevs-halloween-mod/wiki/Changelogs)
+* [Changelogs History](https://github.com/Stev51/stevs-halloween-mod/wiki/Changelogs-History)
 * [Credits](https://github.com/Stev51/stevs-halloween-mod/wiki/Credits)
