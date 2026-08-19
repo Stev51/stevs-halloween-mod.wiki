@@ -1,6 +1,6 @@
 Bag of Candy is a craftable food item.
 
-It's made by consolidating [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) items. Stats-wise, it may or may not be an upgrade over eating the plain Candy items, depending on which particular items are used to craft it.
+It's made by consolidating any nine [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) items. Stats-wise, it may or may not be an upgrade over eating the plain Candy items, depending on which particular items are used to craft it.
 
 ## Stats
 
