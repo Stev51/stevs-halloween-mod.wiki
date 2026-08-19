@@ -34,10 +34,6 @@ It uses the default player model and animations.
     <td> Spawn Group Size </td>
     <td align="center"> 3 - 5 </td>
   </tr>
-  <tr>
-    <td> Spawn Egg Colors </td>
-    <td align="center"> 0xFFAF2A18 <br> 0XFF473333 </td>
-  </tr>
 </table>
 <table>
   <tr>
