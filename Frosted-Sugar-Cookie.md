@@ -1,6 +1,6 @@
 Frosted Sugar Cookie is a craftable [Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Candy) food item.
 
-Like all Candy items, it can be dropped from certain mobs.
+Like all Candy items, it can be dropped from certain mobs, and it can be used to craft [Bag of Candy](https://github.com/Stev51/stevs-halloween-mod/wiki/Bag-of-Candy).
 
 ## Stats
 
