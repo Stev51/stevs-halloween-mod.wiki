@@ -8,7 +8,7 @@ It uses the default player model and animations.
 <table>
   <tr>
     <td> Health </td>
-    <td align="center"> 14 </td>
+    <td align="center"> 10 </td>
   </tr>
   <tr>
     <td> Movement Speed </td>
