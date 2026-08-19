@@ -23,7 +23,7 @@ It can be used to craft [Frosted Sugar Cookies](https://github.com/Stev51/stevs-
   </tr>
   <tr>
     <td> Item Tags </td>
-    <td align="center"> None </td>
+    <td align="center"> <a href="https://github.com/Stev51/stevs-halloween-mod/wiki/Candy">#stevs_halloween_mod:candy</a> </td>
   </tr>
 </table>
 
